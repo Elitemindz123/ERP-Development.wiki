@@ -1,0 +1,5 @@
+![ERP software development company](https://miro.medium.com/max/1400/1*bcz05TWnVhgHLrWApDFkpQ.jpeg)
+
+An **[ERP software development company](https://www.elitemindz.co/blog/what-is-erp-software-for-small-business/)** integrates all information and departments in a centralized platform so anyone can access the required information for more transparency and efficiency. All information, reports, and data is available at one centralized place which helps in decision making and business efficiency. All routine business activities such as accounting, procurement, project management, risk management and compliance, and supply chain operations are managed by an efficient Enterprise Resource Planning (ERP) Software. Business across different industries need ERP Solution to control their entire day-to-day activities across different departments to streamline at one central place for better monitoring and decision making.
+
+**Visit Us:-** [https://www.elitemindz.co/products/erp/](https://www.elitemindz.co/products/erp/)
